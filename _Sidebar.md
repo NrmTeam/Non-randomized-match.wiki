@@ -12,5 +12,5 @@
 <p><strong>Connect</strong></p>
 <ul>
 <li><a href="https://vyterm.com/archives/271" rel="nofollow">Blog</a></li>
-<li><a target="_blank" href="//shang.qq.com/wpa/qunwpa?idkey=cd30a34d6da8639d63656f5facb0d30ba17d6ac4c0dc218354d84d44f17119b3"><img border="0" src="//pub.idqqimg.com/wpa/images/group.png" alt="不随机的cp匹配" title="群聊直达"></a></li>
+<li><a target="_blank" href="//shang.qq.com/wpa/qunwpa?idkey=cd30a34d6da8639d63656f5facb0d30ba17d6ac4c0dc218354d84d44f17119b3">群聊直达</a></li>
 </ul>
