@@ -12,5 +12,5 @@
 <p><strong>Connect</strong></p>
 <ul>
 <li><a href="https://vyterm.com/archives/271" rel="nofollow">Blog</a></li>
-<li><a href="待输入" rel="nofollow">群聊直达</a></li>
+<li><a href="//shang.qq.com/wpa/qunwpa?idkey=55bbf33a033a2b03b9c9172513617dc8ee55da5dfb1cd44196b261e4db898a88" rel="nofollow">群聊直达</a></li>
 </ul>
