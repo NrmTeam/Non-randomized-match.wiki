@@ -12,5 +12,5 @@
 <p><strong>Connect</strong></p>
 <ul>
 <li><a href="https://vyterm.com/archives/271" rel="nofollow">Blog</a></li>
-<li><a target="_blank" href="https://jq.qq.com/?_wv=1027&k=5lEaPLb">群聊直达</a></li>
+<li><a target="_blank" href="https://jq.qq.com/?_wv=1027&k=5lEaPLb">群聊直达（点我一键加群）</a></li>
 </ul>
